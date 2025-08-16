@@ -44,7 +44,7 @@ With **career guidance via an AI chatbot (Groq API)** and **real-time opportunit
 
 - [S Thejaswini](https://github.com/S-Thejaswini)  
 - [Anjithkrishnan K](https://github.com/AnjithKrishnan-946)  
-- [Arjun Sajith](https://github.com/)  
+- [Arjun Sajith](https://github.com/ArjunSajith)
 
 
 
